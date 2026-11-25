@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import styled from 'styled-components';
 import {
-    NUMBER_OF_SEEDS_IN_GHS_BIO,
+    NUMBER_OF_SEATS_IN_GHS_BIO,
     ROUTE_INTERN_ADD_BILLING,
     ROUTE_INTERN_BILLING,
     ROUTE_SCREENING,
@@ -90,7 +90,7 @@ const DiagramContainerStyled = styled.div`
 `;
 
 const DiagramStyled = styled.div`
-    width: ${(props) => (props.$admissions / NUMBER_OF_SEEDS_IN_GHS_BIO) * 100 + '%'};
+    width: ${(props) => (props.$admissions / NUMBER_OF_SEATS_IN_GHS_BIO) * 100 + '%'};
     height: 10px;
     background-color: var(--aka-gelb);
 `;

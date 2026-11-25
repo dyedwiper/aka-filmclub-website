@@ -12,7 +12,7 @@ export const WINTER_SEASON_IDENTIFIER = 'WS';
 
 export const YEAR_OF_FIRST_LISTED_SCREENING = 1957;
 
-export const NUMBER_OF_SEEDS_IN_GHS_BIO = 460;
+export const NUMBER_OF_SEATS_IN_GHS_BIO = 460;
 
 export const STANDARD_TICKET_PRICE = '1,50';
 export const STANDARD_PASS_PRICE = '3,50';
